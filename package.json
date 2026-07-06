@@ -1,0 +1,26 @@
+{
+  "name": "green-tech-energy-optimizer",
+  "version": "1.0.0",
+  "description": "A dependency-free Node.js Energy Management System that automates solar/battery/grid decisions in real time.",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node app.js"
+  },
+  "keywords": [
+    "energy",
+    "green-tech",
+    "solar",
+    "battery",
+    "automation",
+    "optimizer",
+    "sustainability"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
